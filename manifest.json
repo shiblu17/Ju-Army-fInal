@@ -1,0 +1,24 @@
+{
+  "short_name": "JU ARMY",
+  "name": "JU ARMY: Tactical Arena",
+  "description": "Fast-paced 2D multiplayer tactical shooter.",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/8226/8226683.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/8226/8226683.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "./index.html",
+  "display": "standalone",
+  "theme_color": "#020617",
+  "background_color": "#020617",
+  "orientation": "landscape",
+  "scope": "/"
+}
